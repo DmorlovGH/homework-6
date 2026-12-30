@@ -100,6 +100,9 @@ export default function App() {
           Всего задач: {tasks.length} · Выполнено:{' '}
           {tasks.filter((task) => task.done).length}
         </p>
+        <p>
+          Введите часть названия задачи или дисциплины. Например: «ДЗ» или «Вайб».
+        </p>
         <label className="search-label" htmlFor="task-search">Поиск по названию и дисциплине
           <input id="task-search" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Например, React или безопасность" />
         </label>
