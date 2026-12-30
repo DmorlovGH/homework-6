@@ -96,6 +96,10 @@ export default function App() {
       </section>
       <section className="panel" aria-labelledby="list-title" aria-busy={loading}>
         <div className="list-heading"><h2 id="list-title">Список задач</h2><button className="secondary" disabled={loading || saving} onClick={() => void loadTasks()}>Обновить список</button></div>
+        <p>
+          Всего задач: {tasks.length} · Выполнено:{' '}
+          {tasks.filter((task) => task.done).length}
+        </p>
         <label className="search-label" htmlFor="task-search">Поиск по названию и дисциплине
           <input id="task-search" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Например, React или безопасность" />
         </label>
